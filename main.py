@@ -13,6 +13,7 @@ Variations: (a) Fold in 100 g dark chocolate chips + 1 tsp cinnamon. (b) Swap 10
 Tips: 1. Bananas must be black-spotted: underripe ones taste of nothing. 2. Skewer test: moist crumbs mean done, wet batter means 10 more min. 3. Cool fully before slicing, or the crumb tears and the middle sinks."""
 
 # The bounty wants one complete recipe, no more than 1000 characters.
+assert len(ENTRY) <= 1000, "entry exceeds the 1000-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
