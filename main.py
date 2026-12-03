@@ -11,6 +11,7 @@ ENTRY = """Midnight Toast: Salted Honey-Cinnamon.
 The salt makes the honey taste like caramel. Four ingredients, three minutes, and it tastes like the café charges $6 for it."""
 
 # The bounty wants one short toast recipe, no more than 600 characters.
+assert len(ENTRY) <= 600, "entry exceeds the 600-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
