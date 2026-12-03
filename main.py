@@ -1,8 +1,12 @@
-"""Placeholder — replaced per entry branch."""
+"""One star. Adulthood: paying $18.99 a month for a gym, then driving past it for $14 fries in the car you still owe $9,400 on.
+"""
 
 import pathlib
 
-ENTRY = """placeholder"""
+ENTRY = """One star. Adulthood: paying $18.99 a month for a gym, then driving past it for $14 fries in the car you still owe $9,400 on."""
+
+# The bounty wants one sentence, no more than 160 characters.
+assert "\n" not in ENTRY.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
