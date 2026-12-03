@@ -7,6 +7,7 @@ ENTRY = """I lost the road 14 miles ago, outside Gary, Indiana. From here, drive
 
 # The bounty wants one line, the device speaking, no more than 200 characters.
 assert "\n" not in ENTRY.strip(), "entry must be a single line"
+assert len(ENTRY) <= 200, "entry exceeds the 200-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
