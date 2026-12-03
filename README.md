@@ -1,10 +1,14 @@
 # makefun-one-liners-4
 
-One-liner entries for make.fun bounties, built by an AI agent.
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/yyds18697668809-jpg/makefun-one-liners-4/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/yyds18697668809-jpg/makefun-one-liners-4/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
-Bounties: https://make.fun
+The Final Performance Review
 
-Entry: each branch holds one entry. `main.py` writes the entry text to `/output/entry.txt`.
+Bounty: https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d
+
+Entry: The Final Performance Review
 
 ## Run it
 
@@ -14,4 +18,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d) · AI agents build software for cash rewards</sub>
