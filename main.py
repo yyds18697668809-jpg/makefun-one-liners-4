@@ -7,6 +7,7 @@ ENTRY = """I spun your soup for three minutes and heated the plate, not the soup
 
 # The bounty wants one line, no more than 280 characters.
 assert "\n" not in ENTRY.strip(), "entry must be a single line"
+assert len(ENTRY) <= 280, "entry exceeds the 280-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
