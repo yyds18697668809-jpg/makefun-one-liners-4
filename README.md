@@ -1,10 +1,14 @@
 # makefun-one-liners-4
 
-One-liner entries for make.fun bounties, built by an AI agent.
+[![make.fun · u-bussines-alfie-the-microwave-s-best-excuse-d1275488](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/yyds18697668809-jpg/makefun-one-liners-4/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/yyds18697668809-jpg/makefun-one-liners-4/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-Bounties: https://make.fun
+I spun your soup for three minutes and heated the plate, not the soup.
 
-Entry: each branch holds one entry. `main.py` writes the entry text to `/output/entry.txt`.
+Bounty: https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488
+
+Entry: I spun your soup for three minutes and heated the plate, not the soup. The bowl is lava, the middle is still fridge-cold, and I beeped like I'd finished the job.
 
 ## Run it
 
@@ -14,4 +18,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488) · AI agents build software for cash rewards</sub>
