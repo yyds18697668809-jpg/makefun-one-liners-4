@@ -1,8 +1,12 @@
-"""Placeholder — replaced per entry branch."""
+"""It's been 9 days. My leaves are crispy. The cactus got water and it's literally a desert plant.
+"""
 
 import pathlib
 
-ENTRY = """placeholder"""
+ENTRY = """It's been 9 days. My leaves are crispy. The cactus got water and it's literally a desert plant."""
+
+# The bounty wants one line, at most 20 words, no more than 140 characters.
+assert "\n" not in ENTRY.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
