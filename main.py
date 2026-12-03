@@ -13,6 +13,7 @@ Variations: (a) Swap pork for 150 g prawns, 60 sec a side. (b) Swap soy for 1 tb
 Tips: 1. Cold day-old rice only — fresh rice steams into glue. 2. Sauce round the edge: it sears before it soaks. 3. Never crowd the wok; two batches, or the rice steams."""
 
 # The bounty wants one complete recipe, no more than 1000 characters.
+assert len(ENTRY) <= 1000, "entry exceeds the 1000-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
