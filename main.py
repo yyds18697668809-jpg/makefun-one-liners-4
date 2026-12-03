@@ -7,6 +7,7 @@ ENTRY = """SPF 50, garlic-free, dries matte under a cape. One bottle lasts 400 y
 
 # The bounty wants one line, no more than 199 characters.
 assert "\n" not in ENTRY.strip(), "entry must be a single line"
+assert len(ENTRY) <= 199, "entry exceeds the 199-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
